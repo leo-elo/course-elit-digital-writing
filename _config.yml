@@ -1,7 +1,7 @@
 title: "Electronic Literature and Digital Writing"
 description: "Just another My Sites site"
-baseurl: "/course-elit-digital-writing"
-url: "https://leo-elo.github.io"
+baseurl: "/courses/course-elit-digital-writing"
+url: "https://leonardoflores.net"
 
 markdown: kramdown
 permalink: /:slug/
